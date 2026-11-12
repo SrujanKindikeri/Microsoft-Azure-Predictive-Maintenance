@@ -31,6 +31,7 @@ Production-style end-to-end Predictive Maintenance project based on the Azure Pd
 - Branching and merging
 - GitHub Actions CI
 
+<<<<<<< HEAD
 ### Module III — Experiment Tracking & Pipeline Structuring
 - Notebook-based prototyping advantages
 - Complete experimentation notebook (`notebooks/module_3/01_experimentation.ipynb`)
@@ -51,6 +52,8 @@ Production-style end-to-end Predictive Maintenance project based on the Azure Pd
 - Saving the transformation object (`preprocessor.pkl`)
 - Notebook (`notebooks/module_4/01_data_ingestion_transformation.ipynb`)
 
+=======
+>>>>>>> d3104492073dbc8081a4c818a9a28c3105debcfe
 ## 1. Dataset setup
 
 Put the real dataset files in:
@@ -253,6 +256,7 @@ pdm_predictive_maintenance/
 │   ├── interim/
 │   └── processed/
 ├── artifacts/
+<<<<<<< HEAD
 │   ├── module_3/
 │   └── module_4/
 ├── logs/
@@ -269,6 +273,12 @@ pdm_predictive_maintenance/
 ├── scripts/
 │   ├── run_module_3.py
 │   └── run_module_4.py
+=======
+├── logs/
+├── notebooks/
+├── reports/
+├── scripts/
+>>>>>>> d3104492073dbc8081a4c818a9a28c3105debcfe
 ├── src/
 │   ├── api/
 │   ├── config/
@@ -286,6 +296,7 @@ pdm_predictive_maintenance/
 └── README.md
 ```
 
+<<<<<<< HEAD
 ## 12. Module II — Logging, Exception Handling & Git Essentials
 
 Module II adds production-grade logging, a custom exception hierarchy, and
@@ -571,5 +582,8 @@ imputation, unseen categorical values, preprocessor serialization/loading,
 output dimensions, and no train-test leakage.
 
 ## 15. Production note
+=======
+## 12. Production note
+>>>>>>> d3104492073dbc8081a4c818a9a28c3105debcfe
 
 The 0.50 classification threshold is only a baseline. In a real maintenance system, choose the threshold using the business cost of false alarms versus missed failures. Recall is often more important than raw accuracy because missing an actual machine failure can be expensive.

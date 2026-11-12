@@ -14,6 +14,7 @@ venv/
 # Data
 data/raw/*
 !data/raw/.gitkeep
+<<<<<<< HEAD
 data/processed/*
 !data/processed/.gitkeep
 data/interim/*
@@ -26,10 +27,15 @@ artifacts/module_3/*
 !artifacts/module_3/.gitkeep
 artifacts/module_4/*
 !artifacts/module_4/.gitkeep
+=======
+artifacts/*
+!artifacts/.gitkeep
+>>>>>>> d3104492073dbc8081a4c818a9a28c3105debcfe
 
 # IDE
 .vscode/
 .idea/
+<<<<<<< HEAD
 
 # Logs — ignore log files but keep .gitkeep tracked
 *.log
@@ -42,3 +48,5 @@ artifacts/module_4/*
 .pytest_cache/
 .coverage
 htmlcov/
+=======
+>>>>>>> d3104492073dbc8081a4c818a9a28c3105debcfe
