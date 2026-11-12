@@ -1,0 +1,24 @@
+name: pdm-maintenance
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  # Module I / core
+  - pandas>=2.0
+  - numpy>=1.24
+  - scikit-learn>=1.3
+  - joblib>=1.3
+  # Module II uses built-in logging and exceptions — no extra packages needed
+  # Module III — experimentation, EDA, baseline modeling
+  - matplotlib>=3.7
+  - seaborn>=0.12
+  # Testing
+  - pip:
+      - pytest>=7.4
+      - pytest-cov>=4.1
+      - fastapi>=0.100
+      - uvicorn>=0.23
+      - python-dotenv>=1.0
+      - nbformat>=5.9

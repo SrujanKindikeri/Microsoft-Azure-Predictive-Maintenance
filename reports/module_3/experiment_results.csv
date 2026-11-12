@@ -1,0 +1,9 @@
+experiment_id,model_name,dataset_name,random_state,accuracy,precision,recall,f1_score,roc_auc,timestamp
+ee97bb2f,Logistic Regression,PdM_modelling_dataset,42,0.968746,0.387734,0.97111,0.554195,0.993522,2026-11-04 12:22:42
+ee97bb2f,Decision Tree,PdM_modelling_dataset,42,0.996315,0.848145,0.993707,0.915174,0.996971,2026-11-04 12:22:42
+ee97bb2f,Random Forest,PdM_modelling_dataset,42,0.99794,0.907061,0.999428,0.951007,0.999932,2026-11-04 12:22:42
+ee97bb2f,Gradient Boosting,PdM_modelling_dataset,42,0.998919,0.957147,0.990275,0.973429,0.999867,2026-11-04 12:22:42
+668be209,Logistic Regression,PdM_modelling_dataset,42,0.974468,0.437548,0.967963,0.602671,0.992567,2026-11-04 12:30:01
+668be209,Decision Tree,PdM_modelling_dataset,42,0.989797,0.671129,0.960812,0.79026,0.978628,2026-11-04 12:30:01
+668be209,Random Forest,PdM_modelling_dataset,42,0.997854,0.932871,0.961957,0.947191,0.999674,2026-11-04 12:30:01
+668be209,Gradient Boosting,PdM_modelling_dataset,42,0.998438,0.958986,0.963101,0.961039,0.999869,2026-11-04 12:30:01

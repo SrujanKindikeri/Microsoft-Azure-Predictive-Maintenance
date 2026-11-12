@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/module_3/
+!artifacts/module_4/
+artifacts/module_3/*
+!artifacts/module_3/.gitkeep
+artifacts/module_4/*
+!artifacts/module_4/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Logs — ignore log files but keep .gitkeep tracked
+*.log
+!**/.gitkeep
+
+# OS
+.DS_Store
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/

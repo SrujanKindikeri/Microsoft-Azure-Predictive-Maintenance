@@ -1,0 +1,21 @@
+# ── Module I / core dependencies ───────────────────────────────────────────────
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+fastapi>=0.100
+uvicorn>=0.23
+python-dotenv>=1.0
+
+# ── Module II dependencies ─────────────────────────────────────────────────────
+# Module II uses Python's built-in logging and exception modules.
+# pytest is required to run the automated test suite.
+pytest>=7.4
+pytest-cov>=4.1
+
+# ── Module III dependencies ─────────────────────────────────────────────────────
+# Experimentation notebook, EDA, and baseline modeling.
+matplotlib>=3.7
+seaborn>=0.12
+nbformat>=5.9
+tabulate>=0.9
