@@ -1,52 +1,54 @@
+@'
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
 dist/
 build/
-.env
 .venv/
 venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+.streamlit/secrets.toml
+
+# Node
+node_modules/
+frontend/node_modules/
+.next/
+out/
+coverage/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Data
+# Generated datasets
 data/raw/*
 !data/raw/.gitkeep
-<<<<<<< HEAD
-data/processed/*
-!data/processed/.gitkeep
 data/interim/*
 !data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated model artifacts
 artifacts/*
 !artifacts/.gitkeep
-!artifacts/module_3/
-!artifacts/module_4/
-artifacts/module_3/*
-!artifacts/module_3/.gitkeep
-artifacts/module_4/*
-!artifacts/module_4/.gitkeep
-=======
-artifacts/*
-!artifacts/.gitkeep
->>>>>>> d3104492073dbc8081a4c818a9a28c3105debcfe
+
+# Logs
+logs/
+*.log
 
 # IDE
 .vscode/
 .idea/
-<<<<<<< HEAD
-
-# Logs — ignore log files but keep .gitkeep tracked
-*.log
-!**/.gitkeep
 
 # OS
 .DS_Store
-
-# Testing / coverage
-.pytest_cache/
-.coverage
-htmlcov/
-=======
->>>>>>> d3104492073dbc8081a4c818a9a28c3105debcfe
+Thumbs.db
+'@ | Set-Content -Path .gitignore -Encoding utf8
